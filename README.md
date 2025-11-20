@@ -257,8 +257,9 @@ Dự đoán: Lấy label xuất hiện nhiều nhất trong k neighbors gần nh
 
 ```bash
 # Clone repository
-git clone <repository-url>
-cd HW02
+git clone https://github.com/Hieuabssy/HR-Analytics-JobChange-NumPy.git
+cd HR-Analytics-JobChange-NumPy
+
 
 # Install dependencies
 pip install -r requirements.txt
@@ -360,8 +361,8 @@ HW02/
 │    └── models.py                     # ML models implementation từ đầu
 │                                      # Classes: LogisticRegression, NaiveBayes, KNN
 │                                      # Functions: accuracy, precision, recall, f1,
-└───img/
-     ├                                   
+└───img/                               # visualization image
+                                       
 ```
 
 
